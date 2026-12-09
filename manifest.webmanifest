@@ -1,0 +1,20 @@
+{
+  "name": "Huixin — 慧欣",
+  "short_name": "Huixin",
+  "start_url": "/huixin/",
+  "display": "standalone",
+  "background_color": "#FFFDFE",
+  "theme_color": "#FFFDFE",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
