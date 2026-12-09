@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huixin — 慧欣的个人空间</title>
+  <meta name="description" content="Huixin 的个人主页：关于生活美学、随笔与日常收藏的安静一隅。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="/" class="monogram" aria-label="返回 H &amp; W 门户">
+        <span class="monogram-letters">H &amp; W</span>
+        <span class="monogram-sep" aria-hidden="true">/</span>
+        <span class="monogram-current">Huixin</span>
+      </a>
+      <nav class="space-nav" aria-label="站点导航">
+        <a href="/">门户</a>
+        <a href="/ours/">Ours</a>
+        <a href="/huixin/" aria-current="page" class="is-current">Huixin</a>
+        <a href="/weijian/">Weijian</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <figure class="portrait-frame">
+          <div class="frame-inner">
+            <img src="./assets/cover.jpg" alt="午后阳光下的陶瓶花艺与光影" />
+          </div>
+          <figcaption class="frame-caption">Still Life &mdash; Afternoon Light</figcaption>
+        </figure>
+
+        <div class="intro-copy">
+          <p class="eyebrow">Personal Space &mdash; 02</p>
+          <h1 class="hero-title">
+            <span id="person-en">Huixin</span>
+            <span class="title-cn" id="person-cn">慧欣</span>
+          </h1>
+          <p class="tagline" id="person-tagline"></p>
+          <p class="tagline-en" id="person-tagline-en"></p>
+          <div class="bio" id="person-bio"></div>
+          <div class="hero-actions">
+            <a href="#notes" class="btn-solid">阅读随笔</a>
+            <a href="/ours/" class="btn-ghost">前往 Ours 共同空间 &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="currently">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">01 &mdash; Currently</p>
+          <h2 class="section-title">此刻日常</h2>
+        </div>
+        <dl class="ledger-grid" id="currently-list"></dl>
+      </div>
+    </section>
+
+    <section class="section" id="notes">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 &mdash; Journal &amp; Notes</p>
+            <h2 class="section-title">随笔与收藏</h2>
+          </div>
+          <p class="section-hint">点击篇目展开全文</p>
+        </div>
+        <div class="notes-list" id="notes-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="container colophon-inner">
+      <a href="/" class="colophon-brand">&larr; 返回 Huixin &amp; Weijian 门户</a>
+      <div class="colophon-links">
+        <a href="/ours/">Ours 共同空间</a>
+        <a href="/weijian/">Weijian 的主页</a>
+      </div>
+      <p class="colophon-note">Huixin &middot; <span id="year-now"></span></p>
+    </div>
+  </footer>
+
+  <div class="reader-modal" id="reader-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <article class="reader-sheet">
+      <button type="button" class="reader-close" id="reader-close" aria-label="关闭">&times;</button>
+      <p class="reader-meta" id="reader-meta"></p>
+      <h2 class="reader-title" id="reader-title"></h2>
+      <div class="reader-body" id="reader-body"></div>
+    </article>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
